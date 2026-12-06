@@ -22,4 +22,4 @@ For any static GitHub Pages project fetching external RSS or data feeds, always 
 ### Status
 Resolved — `world-monitor.html` and `sim.html` updated and committed.
 
-Live at: https://keywebco.github.io/federation-gods-eye/panels/world-monitor.html
+Live at: https://next-xus.net/federation-gods-eye/panels/world-monitor.html

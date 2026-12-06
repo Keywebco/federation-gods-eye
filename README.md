@@ -6,7 +6,7 @@ This is the Cosmological Observation Room — not a dashboard, a room you enter 
 
 ## Live
 
-[https://keywebco.github.io/federation-gods-eye/](https://keywebco.github.io/federation-gods-eye/)
+[https://next-xus.net/federation-gods-eye/](https://next-xus.net/federation-gods-eye/)
 
 ## What's inside
 
@@ -22,4 +22,4 @@ Plain HTML first. No build step, no framework — the page reads the same to a b
 
 ---
 
-Part of the [NextXus Federation](https://keywebco.github.io).
+Part of the [NextXus Federation](https://next-xus.net/).
