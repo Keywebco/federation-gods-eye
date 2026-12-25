@@ -161,7 +161,7 @@ Tested 2026-10-05 (about 02:40 to 03:45 AM CDT) from the build sandbox with `cur
 | data feed | USGS earthquakes, last 24 hours | https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson | 200 |
 | data feed | NASA EONET open storms and wildfires | https://eonet.gsfc.nasa.gov/api/v3/events/geojson?status=open&days=30&category=severeStorms,wildfires,volcanoes,floods,landslides,earthquakes,dustHaze,drought,tempExtremes | 200 |
 | data feed | GDACS disaster alerts | https://www.gdacs.org/gdacsapi/api/events/geteventlist/EVENTS4APP | 200 |
-| data feed | Map tile sample (CARTO dark) | https://b.basemaps.cartocdn.com/dark_all/2/1/1.png | 200 |
+| data feed | Map tile sample (Esri World Dark Gray Base) | https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/2/1/1 | 200 |
 
 ## panels/world-monitor.html
 
